@@ -4,11 +4,10 @@
 htmltopng is a simple tool that converts an `.html` file into a `.png` image.  
 It’s useful for generating static previews of web pages, documentation, emails, or UI mockups without needing a browser screenshot.
 
-<!-- live-links -->
-**Live:** [gitguy268.github.io/htmltopng](https://gitguy268.github.io/htmltopng/) · [htmltopngconverter.vercel.app](https://htmltopngconverter.vercel.app)
-<!-- /live-links -->
+![htmltopng with code on the left and the preview on the right](docs/screenshot.jpg)
 
-<!-- run-steps:start -->
+**Live:** [gitguy268.github.io/htmltopng](https://gitguy268.github.io/htmltopng/) · [htmltopngconverter.vercel.app](https://htmltopngconverter.vercel.app)
+
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -25,7 +24,6 @@ It’s useful for generating static previews of web pages, documentation, emails
    ```
 
 3. **Open <http://localhost:8000/>** in your browser. Press `Ctrl+C` in the terminal to stop.
-<!-- run-steps:end -->
 
 ## Features
 
